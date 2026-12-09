@@ -1,8 +1,9 @@
 # Small Refactor, 214 Files, One Line
 
-A deterministic Python 3.13 (standard library only) program that writes
-the entry line to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default
-`/output`): one renamed variable and 214 files at the ceremony.
+One renamed variable, a diffstat that confesses everything, and a
+commit message that confesses nothing. `main.py` checks the line
+against the 140-character gate and writes it to `entry.txt` in
+`$MAKEFUN_OUTPUT_DIR` (default `/output`). Run it with:
 
     MAKEFUN_OUTPUT_DIR=out python3 main.py
 
